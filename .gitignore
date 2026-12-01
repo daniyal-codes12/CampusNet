@@ -1,0 +1,4 @@
+campusnet.db
+.secret_key
+__pycache__/
+.venv/

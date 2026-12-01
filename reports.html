@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reports | CampusNet</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="reports"><main><h1 class="pt">Reports</h1>
+<div id="note"></div><div id="stats" class="grid"></div>
+<div class="bar"><a class="btn" href="/api/export/devices.csv" download><i class="bi bi-download"></i> Devices CSV</a><a class="btn" href="/api/export/departments.csv" download><i class="bi bi-download"></i> Departments CSV</a><a class="btn" href="/api/export/dept_stats.csv" download><i class="bi bi-download"></i> Department stats CSV</a><a class="btn" id="x3" href="/api/export/activity.csv" download><i class="bi bi-download"></i> Activity CSV</a></div>
+<div class="card tbl"><h3>Department statistics</h3><table><thead><tr><th>Department</th><th>Devices</th><th>Online</th><th>Offline</th></tr></thead><tbody id="ds"></tbody></table></div><br>
+<div class="card tbl"><h3>Network activity history</h3><div class="bar"><label class="mu">From <input type="date" id="from"></label><label class="mu">To <input type="date" id="to"></label></div><table><thead><tr><th>Time</th><th>Event</th><th>Type</th></tr></thead><tbody id="ac"></tbody></table></div>
+</main><script src="js/script.js"></script><script src="js/reports.js"></script></body></html>
